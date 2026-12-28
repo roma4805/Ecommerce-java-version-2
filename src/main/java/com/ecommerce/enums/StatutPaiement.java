@@ -1,4 +1,4 @@
-package com.ecommerce.model;
+package com.ecommerce.enums;
 
 /** DEV 1 : enumeration de l'UML. */
 public enum StatutPaiement {

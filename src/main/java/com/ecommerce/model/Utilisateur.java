@@ -16,6 +16,7 @@ public sealed abstract class Utilisateur implements Affichable, Serializable
     private String nom;
     private String prenom;
     private String email;
+    // transient : ce champ n'est pas sauvegardé lors de la sérialisation.
     private transient String motDePasse;   
     private String telephone;
 
